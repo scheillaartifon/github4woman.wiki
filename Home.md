@@ -1,1 +1,1 @@
-Welcome to the github4woman wiki!
+Bem-vindo(a) ao meu Wiki! Aqui você encontrará a documentação completa referente a este repositório.
