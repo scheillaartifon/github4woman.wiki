@@ -1,0 +1,1 @@
+Uma "Issue" do GitHub é uma maneira de acompanhar tarefas, melhorias e bugs para projetos no GitHub. Eles funcionam como um sistema de rastreamento de tarefas, onde os colaboradores podem discutir e coordenar o trabalho.
